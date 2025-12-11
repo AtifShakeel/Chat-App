@@ -1,0 +1,24 @@
+{
+  "name": "chat-backend",
+  "version": "1.0.0",
+  "description": "Simple Chat App using Socket.io",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js",
+    "start": "nodemon index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "Chat-Backend",
+    "Node.js",
+    "Chat",
+    "Backend"
+  ],
+  "author": "Atif Shakeel",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.1"
+  }
+}

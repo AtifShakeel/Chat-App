@@ -1,0 +1,10 @@
+# Client
+client/node_modules/
+
+
+# Server
+server/node_modules/
+
+
+# Platform specific
+.vscode/
